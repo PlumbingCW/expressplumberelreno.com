@@ -33,6 +33,24 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <style id="native-body-dispatch-spacing">
 main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header role="banner">
@@ -69,10 +87,10 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 </div>
 <div class="herocall"><div class="lbl">24/7 emergency line</div><div class="num">(866) 310-6010</div><a class="btn gold" href="tel:18663106010">☎ Call now</a></div>
 </div></div>
-<section class="sec"><div class="wrap twocol"><article><section class="blk"><div class="kick">What it is</div><h2>Where the water line begins and ends</h2><div class="panel-card"><p>The service line starts at the water meter and runs underground to the house. The City of El Reno owns the meter and the main in the street. In general, the property owner is responsible for the pipe on the house side of the meter. Call the City of El Reno at 405-262-4070 to confirm where the boundary is on your lot.</p>
+<section class="sec"><div class="wrap twocol"><article><section class="blk" data-dispatch-edge="end"><div class="kick">What it is</div><h2>Where the water line begins and ends</h2><div class="panel-card"><p>The service line starts at the water meter and runs underground to the house. The City of El Reno owns the meter and the main in the street. In general, the property owner is responsible for the pipe on the house side of the meter. Call the City of El Reno at 405-262-4070 to confirm where the boundary is on your lot.</p>
 <p>This matters when a line fails, because a leak before the meter is a city repair and a leak after it is yours.</p>
 <p>Water service pipe must meet the International Plumbing Code (IPC) and be marked to a recognized standard, and 811 locates are required before excavation under the Oklahoma One-Call system.</p></div></section>
-<div class="midcta" data-body-dispatch-native="true"><div><h3>Yard flooding?</h3><p>Close the house main and call the 24/7 line. A plumber can be scheduled the same day when available.</p></div><a class="btn" href="tel:18663106010">☎ Call (866) 310-6010</a></div>
+<div class="midcta" data-body-dispatch-native="true" data-dispatch-tighten><div><h3>Yard flooding?</h3><p>Close the house main and call the 24/7 line. A plumber can be scheduled the same day when available.</p></div><a class="btn" href="tel:18663106010">☎ Call (866) 310-6010</a></div>
 <section class="leadsmart-intake" id="leadsmart-intake-e2" aria-labelledby="leadsmart-intake-e2-title">
 <h2 id="leadsmart-intake-e2-title">Water service line leaks and pressure changes</h2>
 <p>Call about a main water line leak, sudden loss of water pressure or no running water at any tap. Note whether the pressure is low or high at every fixture, and whether a noisy pipe bangs when a tap or appliance shuts off. Water hammer, a fixture fault and a service-line leak need different checks; mention wet ground near the meter if you see it.</p>

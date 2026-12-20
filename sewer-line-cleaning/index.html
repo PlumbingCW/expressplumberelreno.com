@@ -33,6 +33,24 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <style id="native-body-dispatch-spacing">
 main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header role="banner">
@@ -69,8 +87,8 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 </div>
 <div class="herocall"><div class="lbl">24/7 emergency line</div><div class="num">(866) 310-6010</div><a class="btn gold" href="tel:18663106010">☎ Call now</a></div>
 </div></div>
-<section class="sec"><div class="wrap twocol"><article><section class="blk"><div class="kick">First hour</div><h2>Sewer backup: what to do first</h2><div class="urgent"><h3>Protect the house while the line is blocked</h3><p>Raw sewage is a health hazard and a fast-moving flood. Treat any backup as wastewater, not clean water, and take these steps in order.</p><ul class="icon-list"><li><span aria-hidden="true" class="ico">1</span><span>Stop using water everywhere, including toilets, showers and the washing machine.</span></li><li><span aria-hidden="true" class="ico">2</span><span>If wastewater is on the floor, shut off power to that area only if you can reach the panel without standing in water.</span></li><li><span aria-hidden="true" class="ico">3</span><span>Take photos of the damage and the affected drain for your insurance claim.</span></li><li><span aria-hidden="true" class="ico">4</span><span>Call the 24/7 line and tell the dispatcher which drain is overflowing and whether it is a toilet or a floor drain.</span></li></ul><p>Do not run a shop vacuum on sewage. It spreads contamination and ruins the motor.</p></div></section>
-<div class="midcta" data-body-dispatch-native="true"><div><h3>Main line backing up?</h3><p>Call the 24/7 line. A plumber can be scheduled the same day when one is free.</p></div><a class="btn" href="tel:18663106010">☎ Call (866) 310-6010</a></div>
+<section class="sec"><div class="wrap twocol"><article><section class="blk" data-dispatch-edge="end"><div class="kick">First hour</div><h2>Sewer backup: what to do first</h2><div class="urgent"><h3>Protect the house while the line is blocked</h3><p>Raw sewage is a health hazard and a fast-moving flood. Treat any backup as wastewater, not clean water, and take these steps in order.</p><ul class="icon-list"><li><span aria-hidden="true" class="ico">1</span><span>Stop using water everywhere, including toilets, showers and the washing machine.</span></li><li><span aria-hidden="true" class="ico">2</span><span>If wastewater is on the floor, shut off power to that area only if you can reach the panel without standing in water.</span></li><li><span aria-hidden="true" class="ico">3</span><span>Take photos of the damage and the affected drain for your insurance claim.</span></li><li><span aria-hidden="true" class="ico">4</span><span>Call the 24/7 line and tell the dispatcher which drain is overflowing and whether it is a toilet or a floor drain.</span></li></ul><p>Do not run a shop vacuum on sewage. It spreads contamination and ruins the motor.</p></div></section>
+<div class="midcta" data-body-dispatch-native="true" data-dispatch-tighten><div><h3>Main line backing up?</h3><p>Call the 24/7 line. A plumber can be scheduled the same day when one is free.</p></div><a class="btn" href="tel:18663106010">☎ Call (866) 310-6010</a></div>
 <section class="leadsmart-intake" id="leadsmart-intake-s0" aria-labelledby="leadsmart-intake-s0-title">
 <h2 id="leadsmart-intake-s0-title">Emergency sewer backups, odors and roots</h2>
 <p>For an emergency sewer backup, tell us whether sewage comes up through a basement drain, bathtub or shower, and whether using another fixture sets it off. Say if there is a sewer odor without standing water. For repeat clogs, mention whether a prior camera visit found roots and whether you are calling about root removal or another inspection.</p>
