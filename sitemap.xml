@@ -1,54 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://expressplumberelreno.com/about/</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://expressplumberelreno.com/areas/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/backflow-testing/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://expressplumberelreno.com/backflow-testing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/backflow-1-d183eb8d0b.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/bflow-x1-5d992da30d.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberelreno.com/blog/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/burst-pipe-repair/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/cast-iron-pipe-repair/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/coconut-oil-clog-drains-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/commercial-plumbing/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://expressplumberelreno.com/burst-pipe-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/burst-2-d5fbc269a1.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/cast-iron-pipe-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/repair-2-ffd3721147.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/repipe-3-359d7811bc.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/coconut-oil-clog-drains-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/commercial-plumbing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/commercial-kitchen-pipes-x1-393422d211.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/commercial-1-3f946a580d.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberelreno.com/contact/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/dissolve-toilet-paper-clog-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/drain-cleaning/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/faucet-repair/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/garbage-disposal-repair/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/grease-trap-cleaning/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/high-water-bill-leak-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/how-long-to-replace-water-heater-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/how-often-replace-hot-water-heater-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/how-to-vent-tankless-water-heater-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/hydro-jetting/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://expressplumberelreno.com/dissolve-toilet-paper-clog-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/toilet-1-00ecb4ba67.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/faucet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/repair-3-a593493c88.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/garbage-disposal-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/disposal-x1-4387cbabb0.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/grease-trap-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/grease-x1-8434734fef.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/high-water-bill-leak-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/how-long-to-replace-water-heater-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/how-often-replace-hot-water-heater-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/how-to-vent-tankless-water-heater-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/hydro-jetting/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberelreno.com/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/leak-detection/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/leaky-sink-faucet-repair-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/outside-water-faucet-repair-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/plumber-crimson-lake-estates/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/plumber-downtown-el-reno/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/plumber-manning-farms/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/plumber-piedmont/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/plumber-yukon/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/plumbing-installation/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/plumbing-vent-pipe-cover-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://expressplumberelreno.com/leak-detection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/meter-x2-1e1764de97.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/leaky-sink-faucet-repair-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/outside-water-faucet-repair-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/hose-1-6ce194e94e.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/plumber-crimson-lake-estates/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/plumber-downtown-el-reno/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/repair-2-ffd3721147.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/plumber-manning-farms/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/waterline-3-743cc80fca.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/plumber-piedmont/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/plumber-yukon/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/burst-2-d5fbc269a1.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/plumbing-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/basement-rough-in-x1-e12ab01fb9.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/shower-controls-x1-ea266c61e8.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/plumbing-vent-pipe-cover-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/drain-x2-26c5b44f3e.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberelreno.com/privacy/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/repair-plumbing-leak-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/repair-sewer-line-under-house-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/repipe-house-on-slab-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/repiping/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://expressplumberelreno.com/repair-plumbing-leak-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/repair-sewer-line-under-house-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/repipe-house-on-slab-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/repiping/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberelreno.com/services/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/sewer-camera-inspection-before-buying-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/sewer-line-cleaning/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/sewer-line-inspection/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/sewer-line-repair/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/slab-leak-repair-cost-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/slab-leak-repair/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/soda-vinegar-drain-cleaning-el-reno-ok/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/tankless-water-heater/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://expressplumberelreno.com/sewer-camera-inspection-before-buying-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/sewer-line-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/sewer-roots-b1-089a0402e3.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/sewer-line-inspection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/sewer-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/trenchless-1-c93dbb569e.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/sewer-roots-b1-089a0402e3.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/slab-leak-repair-cost-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/slab-leak-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/slab-x1-241923bd20.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/slab-x3-e3c72d1355.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/soda-vinegar-drain-cleaning-el-reno-ok/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/tankless-water-heater/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberelreno.com/terms/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/toilet-repair/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/water-heater-installation/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/water-heater-repair/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/water-heater-replacement/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/water-line-repair/</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://expressplumberelreno.com/water-softener-installation/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://expressplumberelreno.com/toilet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/toilet-2-22c8e77ec6.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/water-heater-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/heater-4-97d28ed90e.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/water-heater-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/heater-flush-b1-9e26b47ba8.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/water-heater-replacement/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/tankless-3-03f10267e1.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/water-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/waterline-3-743cc80fca.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberelreno.com/water-softener-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/softener-2-5fc72fc7c2.webp</image:loc></image:image><image:image><image:loc>https://expressplumberelreno.com/assets/images/editorial/filter-3-9f111c2d0f.webp</image:loc></image:image></url>
 </urlset>
